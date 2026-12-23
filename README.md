@@ -1,107 +1,46 @@
+## Profile snapshot
 
-<h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com/?font=Righteous&size=35&center=true&vCenter=true&width=500&height=70&duration=4000&lines=Hi+There!+👋;+I'm+Omar+Chouchane!;" />
-</h1>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=omarchouchane"><img src="https://www.gitskins.com/api/section/hero?username=omarchouchane&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63453838%3Fu%3D0afaeda749bd01d9adbbea990d3f59e2e4f3d545%26v%3D4" alt="omarchouchane hero visual" /></a>
+</p>
 
-<h3 align="center">DevOps • Cloud • Software Development | Building scalable, secure, and automated systems</h3>
+**Omar Chouchane** · Frontend or full-stack engineer
 
-<br/>
+## About
 
+> Computer Science and Networks Engineering student
 
+- 🏢 Working at **INSAT**
+- 👥 **10** followers · **6** following
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=OmarChouchane&locale=en&mode=daily&theme=dark&hide_border=false&border_radius=5&order=3" height="220" alt="streak graph" />
-</div>
+**Open to:** thoughtful collaboration and useful open source
 
-###
+## Proof at a glance
 
-<br/>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=omarchouchane&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63453838%3Fu%3D0afaeda749bd01d9adbbea990d3f59e2e4f3d545%26v%3D4" alt="omarchouchane stats visual" />
+</p>
 
-<div align="center">
-  <a href="https://www.linkedin.com/in/omar-chouchane-87215a201/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="linkedin logo" />
-  </a>
+<p><code>856 contributions</code> · <code>0 day streak</code></p>
 
-  <a href="https://portfolio-omarchouchane.vercel.app/" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Portfolio&logo=vercel&label=&color=000000&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="portfolio logo" />
-  </a>
+## Core toolkit
 
-  <a href="mailto:omar.chouchane@insat.ucar.tn" target="_blank">
-    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=D14836&logoColor=white&labelColor=&style=for-the-badge" height="35" alt="gmail logo" />
-  </a>
-</div>
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=omarchouchane&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63453838%3Fu%3D0afaeda749bd01d9adbbea990d3f59e2e4f3d545%26v%3D4" alt="omarchouchane stack visual" />
+</p>
 
-<br/>
+## Selected work
 
-## 💻 Tech Stack
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=omarchouchane&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63453838%3Fu%3D0afaeda749bd01d9adbbea990d3f59e2e4f3d545%26v%3D4" alt="omarchouchane projects visual" />
+</p>
 
-<div align="center">
+## Let’s connect
 
-  <!-- Languages -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/java/java-original.svg" height="40" alt="Java" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/python/python-original.svg" height="40" alt="Python" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/javascript/javascript-original.svg" height="40" alt="JavaScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" height="40" alt="TypeScript" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/bash/bash-original.svg" height="40" alt="Bash" />
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=omarchouchane&theme=github-dark&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F63453838%3Fu%3D0afaeda749bd01d9adbbea990d3f59e2e4f3d545%26v%3D4" alt="omarchouchane social visual" />
+</p>
 
-  <!-- Cloud Providers -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/amazonwebservices/amazonwebservices-original-wordmark.svg" height="40" alt="AWS" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/googlecloud/googlecloud-original.svg" height="40" alt="GCP" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/azure/azure-original.svg" height="40" alt="Azure" />
+<a href="https://github.com/omarchouchane">GitHub</a>
 
-  <!-- DevOps / CI-CD -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/docker/docker-original.svg" height="40" alt="Docker" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kubernetes/kubernetes-plain.svg" height="40" alt="Kubernetes" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/helm/helm-original.svg" height="40" alt="Helm" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/githubactions/githubactions-original.svg" height="40" alt="GitHub Actions" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/jenkins/jenkins-original.svg" height="40" alt="Jenkins" />
-  <img src="https://icon.icepanel.io/Technology/svg/Argo-CD.svg" height="40" alt="ArgoCD" />
-
-  <!-- Infrastructure as Code -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/terraform/terraform-original.svg" height="40" alt="Terraform" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/ansible/ansible-original.svg" height="40" alt="Ansible" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/packer/packer-original.svg" height="40" alt="Packer" />
-
-  <!-- Observability / Monitoring -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/prometheus/prometheus-original.svg" height="40" alt="Prometheus" />
-  <img src="https://icon.icepanel.io/Technology/svg/Grafana.svg" height="40" alt="Grafana" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/elasticsearch/elasticsearch-original.svg" height="40" alt="Elastic" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/kibana/kibana-original.svg" height="40" alt="Kibana" />
-
-  <!-- Security / DevSecOps -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/sonarqube/sonarqube-original.svg" height="40" alt="SonarQube" />
-
-  <!-- OS / Networking -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" height="40" alt="Linux" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nginx/nginx-original.svg" height="40" alt="NGINX" />
-
-  <!-- Backend / Dev -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/spring/spring-original.svg" height="40" alt="Spring Boot" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg" height="40" alt="Node.js" />
-
-  <!-- Databases -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg" height="40" alt="PostgreSQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mysql/mysql-original.svg" height="40" alt="MySQL" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/mongodb/mongodb-original.svg" height="40" alt="MongoDB" />
-
-  <!-- Tools -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" height="40" alt="Git" />
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/github/github-original.svg" height="40" alt="GitHub" />
-
-</div>
-
-###
-
-
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://raw.githubusercontent.com/OmarChouchane/OmarChouchane/output/snake.svg" alt="Snake animation" />
-</div>
-
-<br clear="both">
-
-<div align="center">
-  <img src="https://quotes-github-readme.vercel.app/api?type=horizontal&type=vetical&theme=tokyonight" />
-</div>
+<p align="center"><sub>Omar Chouchane · <a href="https://www.gitskins.com/readme-generator?template=community-student-hiring-k91x">student hiring</a> template by <a href="https://www.gitskins.com/creators/Mgeorgievska">@Mgeorgievska</a>, a remix of <a href="https://www.gitskins.com/readme-generator?template=recruiter">Recruiter-ready</a> by GitSkins · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=omarchouchane">GitSkins</a></sub></p>
